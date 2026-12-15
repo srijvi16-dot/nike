@@ -1,0 +1,41 @@
+/* Central product and image registry.
+   Replace any image URL here to update the entire website. */
+const PRODUCTS = [
+  {id:'p1', name:'Air Max Pulse', category:'running', gender:'men', collection:'featured', badge:'New', rating:4.9, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=88', featured:true, new:true, best:true},
+  {id:'p2', name:'Air Force 1 Low', category:'lifestyle', gender:'men', collection:'featured', badge:'Bestseller', rating:4.8, sizes:['39','40','41','42','43'], image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=88', featured:true, new:false, best:true},
+  {id:'p3', name:'Zoom Pegasus 41', category:'running', gender:'women', collection:'featured', badge:'New', rating:4.9, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=88', featured:true, new:true, best:true},
+  {id:'p4', name:'Jordan Retro 4', category:'basketball', gender:'men', collection:'featured', badge:'Limited', rating:5.0, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=88', featured:true, new:false, best:true, limited:true},
+  {id:'p5', name:'Dunk Low Panda', category:'lifestyle', gender:'women', collection:'featured', badge:'Popular', rating:4.8, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=88', featured:true, new:true, best:true},
+  {id:'p6', name:'Metcon 9', category:'training', gender:'men', collection:'featured', badge:'New', rating:4.7, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=88', featured:true, new:true, best:false},
+  {id:'p7', name:'Air Zoom Infinity', category:'running', gender:'men', collection:'featured', badge:'Pro', rating:4.9, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=88', featured:true, new:false, best:true},
+  {id:'p8', name:'React Infinity Run', category:'running', gender:'women', collection:'running', badge:'New', rating:4.8, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=900&q=88', new:true, best:false},
+  {id:'p9', name:'Kobe Mamba Focus', category:'basketball', gender:'men', collection:'basketball', badge:'Limited', rating:4.9, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&w=900&q=88', new:false, best:true, limited:true},
+  {id:'p10', name:'Free Metcon 5', category:'training', gender:'women', collection:'training', badge:'New', rating:4.7, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=88', new:true, best:false},
+  {id:'p11', name:'Air Max 270', category:'lifestyle', gender:'men', collection:'lifestyle', badge:'Bestseller', rating:4.8, sizes:['39','40','41','42','43'], image:'https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=900&q=88', new:false, best:true},
+  {id:'p12', name:'Court Vision Alta', category:'lifestyle', gender:'women', collection:'lifestyle', badge:'New', rating:4.6, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=88', new:true, best:false},
+  {id:'p13', name:'Kids Air Force 1', category:'kids', gender:'kids', collection:'kids', badge:'Kids', rating:4.8, sizes:['28','29','30','31','32'], image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=88', new:true, best:true},
+  {id:'p14', name:'Kids Revolution 7', category:'kids', gender:'kids', collection:'kids', badge:'Kids', rating:4.7, sizes:['27','28','29','30','31'], image:'https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=900&q=88', new:true, best:false},
+  {id:'p15', name:'Zoom Fly 6', category:'running', gender:'men', collection:'running', badge:'Featured', rating:4.8, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1554139844-af2fc8ad3a3a?auto=format&fit=crop&w=900&q=88', new:false, best:true},
+  {id:'p16', name:'Air Max DN', category:'lifestyle', gender:'women', collection:'lifestyle', badge:'Featured', rating:4.7, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=88', new:false, best:false},
+  {id:'p17', name:'Vomero 18', category:'running', gender:'women', collection:'running', badge:'Featured', rating:4.9, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=88', new:false, best:true},
+  {id:'p18', name:'G.T. Cut Academy', category:'basketball', gender:'men', collection:'basketball', badge:'Featured', rating:4.8, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1579338559194-a162d19bf842?auto=format&fit=crop&w=900&q=88', new:false, best:false},
+  {id:'p19', name:'Air Jordan 1 High', category:'basketball', gender:'men', collection:'limited', badge:'Limited', rating:5.0, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=88', limited:true, best:true},
+  {id:'p20', name:'Dunk Low City', category:'lifestyle', gender:'women', collection:'limited', badge:'Exclusive', rating:4.9, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=900&q=88', limited:true, new:true},
+  {id:'p21', name:'Air Max 1 Premium', category:'lifestyle', gender:'men', collection:'limited', badge:'Exclusive', rating:4.9, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=900&q=88', limited:true, best:true},
+  {id:'p22', name:'Pegasus Trail 5', category:'running', gender:'men', collection:'running', badge:'Trail', rating:4.8, sizes:['40','41','42','43','44'], image:'https://images.unsplash.com/photo-1562183241-b937e95585b6?auto=format&fit=crop&w=900&q=88', new:true, best:false},
+  {id:'p23', name:'SuperRep Go 3', category:'training', gender:'women', collection:'training', badge:'Training', rating:4.6, sizes:['36','37','38','39','40'], image:'https://images.unsplash.com/photo-1562424995-2efe650421dd?auto=format&fit=crop&w=900&q=88', new:false, best:true},
+  {id:'p24', name:'Kids Flex Runner', category:'kids', gender:'kids', collection:'kids', badge:'Kids', rating:4.7, sizes:['27','28','29','30','31'], image:'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=88', new:false, best:true}
+];
+
+const CATEGORY_DATA = [
+  {key:'running', titleKey:'running', image:'https://images.unsplash.com/photo-1554139844-af2fc8ad3a3a?auto=format&fit=crop&w=700&q=85'},
+  {key:'basketball', titleKey:'basketball', image:'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?auto=format&fit=crop&w=700&q=85'},
+  {key:'lifestyle', titleKey:'lifestyle', image:'https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=700&q=85'},
+  {key:'training', titleKey:'training', image:'https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=85'},
+  {key:'football', titleKey:'football', image:'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=700&q=85'},
+  {key:'walking', titleKey:'walking', image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=85'},
+  {key:'skateboarding', titleKey:'skateboarding', image:'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=700&q=85'},
+  {key:'kids', titleKey:'kids', image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=85'}
+];
+
+const HERO_IMAGE = 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=92';

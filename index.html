@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width=device-width, initial-scale=1.0">
+  <meta name="description" content="A demo informative Nike-inspired shoe guide. Not an official Nike website.">
+  <title>Nike Shoes — Informative Demo Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="announcement">
+    <p data-i18n="announcement">Explore Nike-inspired sneaker stories, design and performance</p>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home" aria-label="Nike demo home">
+      <span class="brand-mark">NIKE</span>
+      <span class="brand-demo" data-i18n="demo">DEMO</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#all-shoes" data-i18n="navAll">All Shoes</a>
+      <a href="#men" data-i18n="navMen">Men</a>
+      <a href="#women" data-i18n="navWomen">Women</a>
+      <a href="#kids" data-i18n="navKids">Kids</a>
+      <a href="#running" data-i18n="navRunning">Running</a>
+      <a href="#basketball" data-i18n="navBasketball">Basketball</a>
+      <a href="#lifestyle" data-i18n="navLifestyle">Lifestyle</a>
+      <a href="#training" data-i18n="navTraining">Training</a>
+      <a href="#featured" data-i18n="navAirMax">Air Max</a>
+      <a href="#featured" data-i18n="navAirForce">Air Force 1</a>
+      <a href="#featured" data-i18n="navJordan">Jordan</a>
+      <a href="#new-arrivals" data-i18n="navNew">New Arrivals</a>
+      <a href="#best-sellers" data-i18n="navBest">Best Sellers</a>
+      <a href="#spotlight" data-i18n="navSpotlight">Spotlight</a>
+      <a href="#about" data-i18n="navAbout">About Us</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search"><span>⌕</span></button>
+      <button class="lang-btn" id="langToggle" aria-label="Switch language"><span id="langLabel">EN / বাংলা</span></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <label for="searchInput" data-i18n="searchPlaceholder">Search shoes, collections...</label>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="Search shoes, collections...">
+      <button id="searchClose" aria-label="Close search">×</button>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-head">
+      <span data-i18n="menu">Menu</span>
+      <button id="menuClose" aria-label="Close menu">×</button>
+    </div>
+    <nav>
+      <a href="#home" data-i18n="navHome">Home</a><a href="#all-shoes" data-i18n="navAll">All Shoes</a>
+      <a href="#men" data-i18n="navMen">Men</a><a href="#women" data-i18n="navWomen">Women</a>
+      <a href="#kids" data-i18n="navKids">Kids</a><a href="#running" data-i18n="navRunning">Running</a>
+      <a href="#basketball" data-i18n="navBasketball">Basketball</a><a href="#lifestyle" data-i18n="navLifestyle">Lifestyle</a>
+      <a href="#training" data-i18n="navTraining">Training</a><a href="#featured" data-i18n="navAirMax">Air Max</a>
+      <a href="#featured" data-i18n="navAirForce">Air Force 1</a><a href="#featured" data-i18n="navJordan">Jordan</a>
+      <a href="#new-arrivals" data-i18n="navNew">New Arrivals</a><a href="#best-sellers" data-i18n="navBest">Best Sellers</a>
+      <a href="#spotlight" data-i18n="navSpotlight">Spotlight</a><a href="#about" data-i18n="navAbout">About Us</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow" data-i18n="heroEyebrow">Future of movement</span>
+        <h1 data-i18n="heroTitle">Move beyond <em>ordinary.</em></h1>
+        <p data-i18n="heroText">Premium sneakers engineered for everyday motion, bold expression and uncompromising comfort.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#all-shoes" data-i18n="exploreShoes">Explore Shoes</a>
+          <a class="btn btn-secondary" href="#featured" data-i18n="explore">Explore Collection</a>
+        </div>
+        <div class="hero-stats"><div><strong>250+</strong><span data-i18n="styles">Styles</span></div><div><strong>4.9</strong><span data-i18n="rating">Average rating</span></div><div><strong>15+</strong><span data-i18n="collections">Collections</span></div></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-ring"></div>
+        <img id="heroShoe" alt="Premium demo sneaker">
+        <span class="hero-tag tag-top" data-i18n="heroTagOne">Air cushioning</span>
+        <span class="hero-tag tag-bottom" data-i18n="heroTagTwo">Engineered comfort</span>
+      </div>
+      <div class="scroll-note"><span></span><p data-i18n="scroll">Scroll to explore</p></div>
+    </section>
+
+    <section class="section category-section" id="all-shoes">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow" data-i18n="categoryEyebrow">Find your pace</span><h2 data-i18n="categoryTitle">Explore by category</h2></div>
+        <p data-i18n="categoryText">Designed for every move, every mood and every day.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="featuredEyebrow">Icons reimagined</span><h2 data-i18n="featuredTitle">Featured collections</h2></div><p data-i18n="featuredText">Legendary silhouettes, refined for the next generation.</p></div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="section products-section" id="new-arrivals">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="newEyebrow">Just landed</span><h2 data-i18n="newTitle">New arrivals</h2></div><p data-i18n="newText">Fresh drops that set the pace.</p></div>
+      <div class="filter-bar reveal"><button class="filter-chip active" data-filter="all" data-i18n="filterAll">All</button><button class="filter-chip" data-filter="running" data-i18n="filterRunning">Running</button><button class="filter-chip" data-filter="lifestyle" data-i18n="filterLifestyle">Lifestyle</button><button class="filter-chip" data-filter="basketball" data-i18n="filterBasketball">Basketball</button><button class="filter-chip" data-filter="training" data-i18n="filterTraining">Training</button></div>
+      <div class="product-grid" id="newProducts"></div>
+    </section>
+
+    <section class="section products-section" id="best-sellers">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="bestEyebrow">Community favorites</span><h2 data-i18n="bestTitle">Popular picks</h2></div><p data-i18n="bestText">The shoes that inspire the community.</p></div>
+      <div class="product-grid" id="bestProducts"></div>
+    </section>
+
+    <section class="section collection-section" id="men">
+      <div class="collection-copy reveal"><span class="eyebrow" data-i18n="menEyebrow">For him</span><h2 data-i18n="menTitle">Men's collection</h2><p data-i18n="menText">Performance and street style, built for every part of your day.</p><a href="#menProducts" class="text-link" data-i18n="viewCollection">View collection →</a></div>
+      <div class="collection-tools reveal"><select id="menSizeFilter" aria-label="Filter by size"><option value="all" data-i18n="sizeAll">All sizes</option></select></div>
+      <div class="product-grid" id="menProducts"></div>
+    </section>
+
+    <section class="section collection-section" id="women">
+      <div class="collection-copy reveal"><span class="eyebrow" data-i18n="womenEyebrow">For her</span><h2 data-i18n="womenTitle">Women's collection</h2><p data-i18n="womenText">Expressive silhouettes and cloud-soft comfort for every stride.</p><a href="#womenProducts" class="text-link" data-i18n="viewCollection">View collection →</a></div>
+      <div class="collection-tools reveal"><select id="womenSizeFilter" aria-label="Filter by size"><option value="all" data-i18n="sizeAll">All sizes</option></select></div>
+      <div class="product-grid" id="womenProducts"></div>
+    </section>
+
+    <section class="section collection-section" id="kids">
+      <div class="collection-copy reveal"><span class="eyebrow" data-i18n="kidsEyebrow">Little movers</span><h2 data-i18n="kidsTitle">Kids' collection</h2><p data-i18n="kidsText">Bright, durable sneakers made for growing feet and big adventures.</p><a href="#kidsProducts" class="text-link" data-i18n="viewCollection">View collection →</a></div>
+      <div class="product-grid" id="kidsProducts"></div>
+    </section>
+
+    <section class="section sports-section" id="running">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="sportsEyebrow">Built for performance</span><h2 data-i18n="sportsTitle">Running & sports</h2></div><p data-i18n="sportsText">Responsive cushioning and locked-in support for every training goal.</p></div>
+      <div class="sports-banners reveal">
+        <article class="sports-banner running-banner"><span data-i18n="running">Running</span><h3 data-i18n="runningTitle">Run beyond limits</h3><a href="#runningProducts" data-i18n="explore">Explore →</a></article>
+        <article class="sports-banner basketball-banner" id="basketball"><span data-i18n="basketball">Basketball</span><h3 data-i18n="basketballTitle">Own the court</h3><a href="#basketballProducts" data-i18n="explore">Explore →</a></article>
+        <article class="sports-banner training-banner" id="training"><span data-i18n="training">Training</span><h3 data-i18n="trainingTitle">Train with power</h3><a href="#trainingProducts" data-i18n="explore">Explore →</a></article>
+      </div>
+      <div class="product-grid" id="runningProducts"></div>
+      <div class="product-grid compact-grid" id="basketballProducts"></div>
+      <div class="product-grid compact-grid" id="trainingProducts"></div>
+    </section>
+
+    <section class="section lifestyle-section" id="lifestyle">
+      <div class="lifestyle-panel reveal"><div><span class="eyebrow" data-i18n="lifestyleEyebrow">Everyday icons</span><h2 data-i18n="lifestyleTitle">Lifestyle sneakers</h2><p data-i18n="lifestyleText">Effortless pairs that move from city streets to weekend escapes.</p></div><div class="product-grid" id="lifestyleProducts"></div></div>
+    </section>
+
+    <section class="section limited-section" id="limited">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="limitedEyebrow">Rare & remarkable</span><h2 data-i18n="limitedTitle">Exclusive limited editions</h2></div><p data-i18n="limitedText">Small-batch stories made for collectors.</p></div>
+      <div class="limited-grid" id="limitedProducts"></div>
+    </section>
+
+    <section class="section offer-section" id="spotlight">
+      <div class="offer-panel reveal">
+        <div class="offer-copy"><span class="eyebrow" data-i18n="spotlightEyebrow">Collection spotlight</span><h2 data-i18n="spotlightTitle">Icons that shaped sneaker culture</h2><p data-i18n="spotlightText">Discover the design ideas, technology and cultural impact behind standout silhouettes.</p><a class="btn btn-primary" href="#spotlightProducts" data-i18n="discover">Discover the collection</a></div>
+        <div class="offer-image"><img id="offerShoe" alt="Limited offer sneaker"></div>
+      </div>
+      <div class="product-grid spotlight-grid" id="spotlightProducts"></div>
+    </section>
+
+    <section class="section why-section" id="about">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="whyEyebrow">Design & innovation</span><h2 data-i18n="whyTitle">What makes a sneaker iconic</h2></div><p data-i18n="whyText">A closer look at the ideas behind comfort, movement and culture.</p></div>
+      <div class="why-grid" id="whyGrid"></div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="reviewsEyebrow">Real experiences</span><h2 data-i18n="reviewsTitle">Loved by movers</h2></div><p data-i18n="reviewsText">Thousands of five-star moments from our community.</p></div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </section>
+
+    <section class="section newsletter-section" id="contact">
+      <div class="newsletter-panel reveal"><div><span class="eyebrow" data-i18n="newsletterEyebrow">Stay in motion</span><h2 data-i18n="newsletterTitle">Get first access to every drop.</h2><p data-i18n="newsletterText">New releases, private offers and stories worth sharing.</p></div><form id="newsletterForm" novalidate><div class="email-field"><input type="email" id="newsletterEmail" aria-label="Email address" placeholder="Enter your email"><button type="submit" data-i18n="subscribe">Subscribe</button></div><p class="form-message" id="newsletterMessage"></p></form></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-mark">NIKE</span><span class="brand-demo" data-i18n="demo">DEMO</span></a><p data-i18n="footerAbout">A demo concept guide celebrating sneaker culture. Not affiliated with or authorized by Nike.</p></div>
+      <div><h3 data-i18n="footerExplore">Explore</h3><a href="#all-shoes" data-i18n="navAll">All Shoes</a><a href="#men" data-i18n="navMen">Men</a><a href="#women" data-i18n="navWomen">Women</a><a href="#kids" data-i18n="navKids">Kids</a></div>
+      <div><h3 data-i18n="footerLearn">Learn</h3><a href="#about" data-i18n="design">Design</a><a href="#about" data-i18n="technology">Technology</a><a href="#reviews" data-i18n="culture">Culture</a><a href="#contact" data-i18n="navContact">Contact</a></div>
+      <div><h3 data-i18n="footerFollow">Follow</h3><p>Instagram · Facebook · X</p><p>Dhaka, Bangladesh<br>demo@example.com<br>+880 1700-000000</p></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Nike Shoes Demo Guide. <span data-i18n="rights">All rights reserved.</span></p><p data-i18n="demoNotice">Demo content only — not an official Nike website or retailer.</p></div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="modal" id="quickView" aria-hidden="true"><div class="modal-card"><button class="modal-close" aria-label="Close">×</button><div id="quickViewContent"></div></div></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
